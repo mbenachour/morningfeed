@@ -1,0 +1,22 @@
+# AI-Focused Developer Blog RSS Feeds
+# Add one feed URL per line
+# Lines starting with # are comments
+
+# ============================================
+# AI Research Labs
+# ============================================
+https://deepmind.com/blog/feed/basic
+https://research.google/blog/rss
+https://huggingface.co/blog/feed.xml
+
+# ============================================
+# AI/ML Companies
+# ============================================
+https://developer.nvidia.com/blog/feed
+https://openai.com/blog/rss.xml
+
+# ============================================
+# Anthropic (Community-maintained feeds)
+# ============================================
+https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_research.xml
+https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml

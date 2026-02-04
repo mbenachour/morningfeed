@@ -1,0 +1,29 @@
+# Browser state (contains login cookies)
+.browser_state/
+
+# Environment variables (secrets)
+.env
+
+# Generated content (recreate with scripts)
+articles/
+downloads/
+combined_articles.md
+processed.txt
+processed_backup.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
